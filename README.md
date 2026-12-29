@@ -14,3 +14,10 @@ This repository tracks daily Python and Groq API learning projects.
 day1/
 day2/
 ```
+
+## Learning index
+
+| Day | Topic | Branch |
+| --- | --- | --- |
+| 1 | Groq API basics | [day1](../../tree/day1) |
+| 2 | System and user prompt roles | [day2](../../tree/day2) |
